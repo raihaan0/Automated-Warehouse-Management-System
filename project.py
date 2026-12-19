@@ -1,28 +1,5 @@
 import time
 import datetime
-# # CFS2103: Introduction to Procedural Programming 
-#
-# ## Final Major Project - Assessment Specification
-#
-# ### 📄 Project: Automated Warehouse Management System
-#
-# **Submission Date:** 18/12/2026 by 17:00 PM
-#
-# **Submission Format:** A single ZIP file containing your Python source code and a Word or PDF report (1500-word).
-
-
-# ### **3. Assessment Brief**
-#
-# #### **3.1 Project Overview**
-#
-# Your task is to develop a Python program that simulates the management of an automated warehouse. In this scenario, you will manage a fleet of **robots** and a team of **human workers**. Your program will act as the central control system, allowing a warehouse manager to assign tasks, monitor the status of all resources, and track the flow of inventory.
-#
-# Your final submission will include two key components:
-# 1.  **A complete Python Program:** A functional, well-structured, and documented program that fulfills all the requirements outlined below.
-# 2.  **A Report:** A separate document (maximum 1500 words) that includes your program's design, functionality, and screenshots that demonstrate how your program operates under different scenarios and test cases. The document should focus on the solution’s behaviour, error handling, and justification of design choices.
-#
-# The assessment includes the standard of the source code (layout, indentation, identifiers, comments, etc.) as well as functionality. Code should follow the usual python conventions, Procedural Programming principles and good practice; the project will also be marked on how well the solution has been designed.
-
 
 robots = [{'id': "r1", 'status': 'idle'},{'id': "r2", 'status': 'idle'}]  # List of robot dictionaries
 workers = [{'id':"w1", 'status': 'idle'},{'id': "w2", 'status': 'idle'}]  # List of worker dictionaries
@@ -95,30 +72,6 @@ def remove_worker(worker_id):
         print("worker does not exists")
         return None
     # Your logic here
-
-
-# ### **2. Inventory Management**
-#
-# Your program must track and update the items in the warehouse.
-#
-# ---
-#
-# #### Initial Inventory from File
-# - Create `inventory.txt` with data like:  
-#   * Laptops,50
-#   * Keyboards,120
-# - At startup, load this into a dictionary using a function like `load_inventory()`.
-# - Use `.strip()` to remove spaces and `.split(',')` to separate name and quantity.
-#
-# ---
-#
-# #### Updating Stock
-# - Create a function like `update_stock(item_name, quantity)`.
-# - If the item exists, update its quantity.
-# - If new, add it to the dictionary.
-
-
-# Starter code for Inventory Management
 
 inventory = {}  # Dictionary {item_name: quantity}
 
@@ -344,40 +297,3 @@ def main():
 if __name__ == "__main__":
     main()
 
-# 
-
-
-#
-# ### **Written Documentation Requirements**
-# Alongside your Python program, you must submit a **1500-word written report** that covers:
-#
-# 1. **Overview of the Robotic Warehouse Management System**
-#    - What your program does
-#    - Main features and functionality
-#    - The purpose of each main component
-#
-# 2. **Use of Procedural Programming Concepts**
-#    - How you used variables, loops, conditionals, and functions
-#    - Examples from your code showing these in use
-#
-# 3. **Testing and Error-Handling Approach**
-#    - How you tested your program
-#    - The different error cases you considered
-#    - How your code deals with invalid inputs, missing files, and unavailable resources
-#
-# 4. **Design Choices**
-#    - Justifications for your chosen data structures
-#    - Why you structured your code in a particular way
-#    - Any trade-offs you made between simplicity, efficiency, and clarity
-#
-# 5. **Screenshots of Your Program in Action**
-#    - Adding robots/workers
-#    - Assigning tasks
-#    - Updating inventory
-#    - Displaying real-time status
-#    - Generating and viewing the daily report
-#
-# **Note:** Screenshots should be clear and labelled.  
-# Your written report should **not** just describe what you coded — it should **explain your reasoning** behind how you coded it.
-#
-# ---
